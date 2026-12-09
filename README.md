@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1c3f73,100:70a5fd&height=220&section=header&text=KENDAL%20VR&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=XR%20Developer%20%7C%20On-Device%20AI%20%7C%20Reality%20Architect&descAlignY=53&descSize=18" width="100%" alt="Kendal VR">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1c3f73,100:70a5fd&height=220&section=header&text=KendalXR&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=XR%20Developer%20%7C%20On-Device%20AI%20%7C%20Reality%20Architect&descAlignY=53&descSize=18" width="100%" alt="KendalXR">
 
 <img src="https://komarev.com/ghpvc/?username=kendal-dev&label=PROFILE+VIEWS&color=70a5fd&style=for-the-badge&logo=github" alt="Profile views">
 <img src="https://img.shields.io/github/followers/kendal-dev?label=FOLLOWERS&style=for-the-badge&color=70a5fd&logo=github&labelColor=000000" alt="Followers">
@@ -16,8 +16,8 @@
 ### 🌟 About me
 
 ```js
-const kendalVR = {
-  name:      "Kevin Daniel Lozano",
+const kendalXR = {
+  name:      "Daniel Lozano",
   location:  "Santa Cruz, Bolivia",
   role:      "XR Developer & On-Device AI",
   studying:  "Systems Engineering · Univalle",
@@ -48,7 +48,7 @@ const kendalVR = {
 ### 🤝 Let's connect
 
 <a href="https://linkedin.com/in/danielvr-dev"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
-<a href="https://instagram.com/kendalvr.dev"><img src="assets/btn-instagram.svg" height="40" alt="Instagram"></a>
+<a href="https://instagram.com/kendalxr.dev"><img src="assets/btn-instagram.svg" height="40" alt="Instagram"></a>
 <a href="https://youtu.be/HYLDNIek2nM"><img src="assets/btn-youtube.svg" height="40" alt="Demo reel"></a>
 
 <br><br>
