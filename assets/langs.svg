@@ -6,39 +6,39 @@
     @keyframes in { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; stroke-dasharray: none !important } }</style>
   <defs><clipPath id="bar"><rect x="24" y="48" width="382" height="12" rx="6"/></clipPath></defs>
-  <rect x=".5" y=".5" width="429" height="189" rx="16" fill="#05070c" stroke="#70a5fd" stroke-opacity=".3"/>
-  <text x="24" y="30" class="m" font-size="11" fill="#70a5fd" letter-spacing="2">TOP LANGUAGES · PUBLIC REPOS</text>
+  <rect x=".5" y=".5" width="429" height="189" rx="16" fill="#05090b" stroke="#33ccd7" stroke-opacity=".3"/>
+  <text x="24" y="30" class="m" font-size="11" fill="#33ccd7" letter-spacing="2">TOP LANGUAGES · PUBLIC REPOS</text>
   <rect x="24" y="48" width="382" height="12" rx="6" fill="#ffffff" fill-opacity=".07"/>
   <g clip-path="url(#bar)">
-  <rect x="24.0" y="48" width="136.1" height="12" fill="#7355dd" class="in" style="animation-delay:0.2s"/>
-  <rect x="160.1" y="48" width="87.9" height="12" fill="#e34c26" class="in" style="animation-delay:0.30000000000000004s"/>
-  <rect x="248.0" y="48" width="77.4" height="12" fill="#3572A5" class="in" style="animation-delay:0.4s"/>
-  <rect x="325.4" y="48" width="37.8" height="12" fill="#f1e05a" class="in" style="animation-delay:0.5s"/>
-  <rect x="363.2" y="48" width="18.4" height="12" fill="#3178c6" class="in" style="animation-delay:0.6000000000000001s"/>
-  <rect x="381.6" y="48" width="14.4" height="12" fill="#663399" class="in" style="animation-delay:0.7s"/>
+  <rect x="24.0" y="48" width="133.0" height="12" fill="#7355dd" class="in" style="animation-delay:0.2s"/>
+  <rect x="157.0" y="48" width="90.0" height="12" fill="#e34c26" class="in" style="animation-delay:0.30000000000000004s"/>
+  <rect x="247.0" y="48" width="76.5" height="12" fill="#3572A5" class="in" style="animation-delay:0.4s"/>
+  <rect x="323.5" y="48" width="36.9" height="12" fill="#f1e05a" class="in" style="animation-delay:0.5s"/>
+  <rect x="360.5" y="48" width="21.6" height="12" fill="#3178c6" class="in" style="animation-delay:0.6000000000000001s"/>
+  <rect x="382.1" y="48" width="14.1" height="12" fill="#663399" class="in" style="animation-delay:0.7s"/>
   </g>
   <g class="in" style="animation-delay:0.6s">
     <circle cx="30" cy="88" r="6" fill="#7355dd"/>
-    <text x="44" y="92" class="t" font-size="13" fill="#e8f0ff">C#</text>
-    <text x="200" y="92" text-anchor="end" class="m" font-size="12" fill="#9ebeff">35.6%</text></g>
+    <text x="44" y="92" class="t" font-size="13" fill="#e6f6f7">C#</text>
+    <text x="200" y="92" text-anchor="end" class="m" font-size="12" fill="#8fb9bc">34.8%</text></g>
   <g class="in" style="animation-delay:0.7s">
     <circle cx="230" cy="88" r="6" fill="#e34c26"/>
-    <text x="244" y="92" class="t" font-size="13" fill="#e8f0ff">HTML</text>
-    <text x="400" y="92" text-anchor="end" class="m" font-size="12" fill="#9ebeff">23.0%</text></g>
+    <text x="244" y="92" class="t" font-size="13" fill="#e6f6f7">HTML</text>
+    <text x="400" y="92" text-anchor="end" class="m" font-size="12" fill="#8fb9bc">23.6%</text></g>
   <g class="in" style="animation-delay:0.8s">
     <circle cx="30" cy="118" r="6" fill="#3572A5"/>
-    <text x="44" y="122" class="t" font-size="13" fill="#e8f0ff">Python</text>
-    <text x="200" y="122" text-anchor="end" class="m" font-size="12" fill="#9ebeff">20.3%</text></g>
+    <text x="44" y="122" class="t" font-size="13" fill="#e6f6f7">Python</text>
+    <text x="200" y="122" text-anchor="end" class="m" font-size="12" fill="#8fb9bc">20.0%</text></g>
   <g class="in" style="animation-delay:0.9s">
     <circle cx="230" cy="118" r="6" fill="#f1e05a"/>
-    <text x="244" y="122" class="t" font-size="13" fill="#e8f0ff">JavaScript</text>
-    <text x="400" y="122" text-anchor="end" class="m" font-size="12" fill="#9ebeff">9.9%</text></g>
+    <text x="244" y="122" class="t" font-size="13" fill="#e6f6f7">JavaScript</text>
+    <text x="400" y="122" text-anchor="end" class="m" font-size="12" fill="#8fb9bc">9.7%</text></g>
   <g class="in" style="animation-delay:1s">
     <circle cx="30" cy="148" r="6" fill="#3178c6"/>
-    <text x="44" y="152" class="t" font-size="13" fill="#e8f0ff">TypeScript</text>
-    <text x="200" y="152" text-anchor="end" class="m" font-size="12" fill="#9ebeff">4.8%</text></g>
+    <text x="44" y="152" class="t" font-size="13" fill="#e6f6f7">TypeScript</text>
+    <text x="200" y="152" text-anchor="end" class="m" font-size="12" fill="#8fb9bc">5.7%</text></g>
   <g class="in" style="animation-delay:1.1s">
     <circle cx="230" cy="148" r="6" fill="#663399"/>
-    <text x="244" y="152" class="t" font-size="13" fill="#e8f0ff">CSS</text>
-    <text x="400" y="152" text-anchor="end" class="m" font-size="12" fill="#9ebeff">3.8%</text></g>
+    <text x="244" y="152" class="t" font-size="13" fill="#e6f6f7">CSS</text>
+    <text x="400" y="152" text-anchor="end" class="m" font-size="12" fill="#8fb9bc">3.7%</text></g>
 </svg>
