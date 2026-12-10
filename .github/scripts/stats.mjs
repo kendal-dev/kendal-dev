@@ -2,7 +2,7 @@
 // Runs daily in .github/workflows/stats.yml; no dependencies (Node 20+).
 import { writeFileSync } from 'node:fs';
 
-const login = process.env.GH_LOGIN || 'kendal-dev';
+const login = process.env.GH_LOGIN || 'kendalxr';
 const token = process.env.GITHUB_TOKEN;
 if (!token) { console.error('GITHUB_TOKEN is missing'); process.exit(1); }
 
